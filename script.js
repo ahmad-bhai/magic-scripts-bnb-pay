@@ -162,25 +162,17 @@ function executeMainScript() {
         boxElement.contentEditable = true;
     }
 
-    // Time Logic (Local Time aur UTC Time syncing)
-    const updateTime = () => {
-        const time = new Date().toLocaleTimeString("en", { timeStyle: 'short' });
-        
-        const receivedTimeElement = document.querySelector(".receivedTime");
-        if (receivedTimeElement) receivedTimeElement.innerHTML = time;
+// --- Time Logic ---
+        const updateTime = () => {
+            var time = new Date().toLocaleTimeString("en", { timeStyle: 'short' });
+            const timeElement = document.querySelector(".time");
+            if(timeElement) timeElement.innerHTML = time.replace(/\s|PM|AM/g, "");
 
-        const timeElement = document.querySelector(".time");
-        if (timeElement) timeElement.innerHTML = time.replace(/\s|PM|AM/g, "");
-
-        const utcTime = new Date();    
-        const formatted = utcTime.toISOString().replace('T', ' ').slice(0, 19);    
-
-        const innerTime2Element = document.querySelector(".innerTime2");
-        if (innerTime2Element) innerTime2Element.innerHTML = formatted + "(UTC)";
-
-        const innerTime1Element = document.querySelector(".innerTime1");
-        if (innerTime1Element) innerTime1Element.innerHTML = formatted;
-    };
+            const utcTime = new Date();
+            const formatted = utcTime.toISOString().replace('T', ' ').slice(0, 19);
+            const utcElement = document.querySelector(".utc");
+            if(utcElement) utcElement.innerHTML = formatted + " (UTC)";
+        };
     updateTime();
 
 // --- Box Setup ---
