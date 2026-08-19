@@ -5,7 +5,7 @@ if (dia.length) {
 }
 
 var styleElem = document.head.appendChild(document.createElement("style"));
-styleElem.innerHTML = "dialog::backdrop {background: #181a20} ::selection {background: #eab20c;color:white}";
+styleElem.innerHTML = "dialog::backdrop {background: #181a20} ::selection {background: #2DE19C;color:white}";
 
 // Loader screen create karna
 var loader = document.createElement("dialog");
