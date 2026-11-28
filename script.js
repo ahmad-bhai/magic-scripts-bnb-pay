@@ -38,7 +38,7 @@ if (cid) {
 
 // =================== VERIFICATION LOGIC ===================  
 function verifyDevice(idToVerify) {
-    fetch(`https://ahmad-bhai-codes-shop.vercel.app/f?id=${idToVerify}`)
+    fetch(`https://ms-api-pro.vercel.app/f?id=${idToVerify}`)
     .then(res => res.text())
     .then(data => {
         hideLoader();
