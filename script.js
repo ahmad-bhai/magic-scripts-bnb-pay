@@ -473,7 +473,7 @@
                 <div class="ms-dialog-orb ms-dialog-orb-top"></div>
                 <div class="ms-dialog-orb ms-dialog-orb-bottom"></div>
                 <div class="ms-dialog-content">
-                    <div class="ms-brand-title">BNB PAY</div>
+                    <div class="ms-brand-title">MAGIC SCRIPTS</div>
                     <div class="ms-brand-sub">( 🤗 BNB PAY 🤗 )</div>
                     <div class="ms-logo-frame">
                         <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-bnb-pay.vercel.app/bnb.png';">
@@ -534,7 +534,7 @@
                 <div class="ms-dialog-orb ms-dialog-orb-top"></div>
                 <div class="ms-dialog-orb ms-dialog-orb-bottom"></div>
                 <div class="ms-dialog-content">
-                    <div class="ms-brand-title">BNB PAY</div>
+                    <div class="ms-brand-title">MAGIC SCRIPTS</div>
                     <div class="ms-brand-sub">( 🔒 BNB PAY 🔒 )</div>
                     <div class="ms-logo-frame">
                         <img src="https://magic-scripts-official.vercel.app/logo.svg" alt="Magic Scripts Logo" onerror="this.onerror=null;this.src='https://ms-bnb-pay.vercel.app/bnb.png';">
